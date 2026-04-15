@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A minimal portfolio showcasing photography and videography." />
+  <title>Portfolio — Visual Work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark"></span>
+      <span>Portfolio</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#video">Motion</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow reveal">Photographer · Filmmaker</p>
+        <h1 class="hero__title">
+          <span class="reveal-line"><span>Capturing light,</span></span>
+          <span class="reveal-line"><span>stories &amp; stillness.</span></span>
+        </h1>
+        <p class="hero__sub reveal">
+          A selection of recent frames and moving pictures — crafted with patience and a careful eye.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#work" class="btn btn--primary">View Work</a>
+          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero__scroll reveal" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- WORK / PHOTO GRID -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <p class="eyebrow reveal">01 — Selected Photography</p>
+        <h2 class="section__title reveal">Recent frames.</h2>
+      </div>
+
+      <div class="filters reveal" role="tablist">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="portrait">Portrait</button>
+        <button class="filter" data-filter="landscape">Landscape</button>
+        <button class="filter" data-filter="street">Street</button>
+        <button class="filter" data-filter="studio">Studio</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <figure class="card" data-cat="portrait" style="--d:0ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=900&q=70" alt="Portrait in soft light" />
+          </div>
+          <figcaption>
+            <span>Quiet Hours</span>
+            <em>Portrait · 2025</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card card--tall" data-cat="landscape" style="--d:60ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=70" alt="Mountain range at dusk" />
+          </div>
+          <figcaption>
+            <span>Silent Ridge</span>
+            <em>Landscape · 2025</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card" data-cat="street" style="--d:120ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900&q=70" alt="Street at night" />
+          </div>
+          <figcaption>
+            <span>After Hours</span>
+            <em>Street · 2024</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card card--wide" data-cat="studio" style="--d:180ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1200&q=70" alt="Studio still life" />
+          </div>
+          <figcaption>
+            <span>Objects, Arranged</span>
+            <em>Studio · 2025</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card" data-cat="portrait" style="--d:240ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=900&q=70" alt="Portrait under warm lamp" />
+          </div>
+          <figcaption>
+            <span>Golden Room</span>
+            <em>Portrait · 2024</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card card--tall" data-cat="landscape" style="--d:300ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900&q=70" alt="Lake reflection" />
+          </div>
+          <figcaption>
+            <span>Reflections</span>
+            <em>Landscape · 2024</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card" data-cat="street" style="--d:360ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1473221326025-9183b464bb7e?w=900&q=70" alt="Rainy street" />
+          </div>
+          <figcaption>
+            <span>Wet Pavement</span>
+            <em>Street · 2025</em>
+          </figcaption>
+        </figure>
+
+        <figure class="card" data-cat="studio" style="--d:420ms">
+          <div class="card__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=70" alt="Product on neutral background" />
+          </div>
+          <figcaption>
+            <span>Form Study</span>
+            <em>Studio · 2025</em>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- VIDEO / MOTION -->
+    <section class="section section--dark" id="video">
+      <div class="section__head">
+        <p class="eyebrow reveal">02 — Motion</p>
+        <h2 class="section__title reveal">Moving pictures.</h2>
+      </div>
+
+      <div class="reels">
+        <a class="reel reveal" href="https://vimeo.com" target="_blank" rel="noopener noreferrer">
+          <div class="reel__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1499415479124-43c32433a620?w=1200&q=70" alt="Into the Mist thumbnail" />
+            <span class="reel__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            </span>
+          </div>
+          <div class="reel__meta">
+            <h3>Into the Mist</h3>
+            <p>Short film · 2025</p>
+          </div>
+        </a>
+
+        <a class="reel reveal" href="https://vimeo.com" target="_blank" rel="noopener noreferrer">
+          <div class="reel__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&q=70" alt="Altitude thumbnail" />
+            <span class="reel__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            </span>
+          </div>
+          <div class="reel__meta">
+            <h3>Altitude</h3>
+            <p>Travel reel · 2024</p>
+          </div>
+        </a>
+
+        <a class="reel reveal" href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+          <div class="reel__media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=70" alt="Still Water thumbnail" />
+            <span class="reel__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            </span>
+          </div>
+          <div class="reel__meta">
+            <h3>Still Water</h3>
+            <p>Documentary · 2024</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about__grid">
+        <div class="about__image reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=900&q=70" alt="Photographer at work" />
+        </div>
+        <div class="about__text">
+          <p class="eyebrow reveal">03 — About</p>
+          <h2 class="section__title reveal">A patient eye for honest moments.</h2>
+          <p class="reveal">
+            I'm an independent photographer and filmmaker focused on documentary,
+            portraiture, and natural light. My work lives somewhere between the
+            observed and the imagined — quiet frames that hold a little longer.
+          </p>
+          <p class="reveal">
+            Recent clients include brands and publications working in travel,
+            fashion, and editorial spaces. Available for commissions worldwide.
+          </p>
+          <ul class="about__list reveal">
+            <li><strong>120+</strong><span>Projects delivered</span></li>
+            <li><strong>18</strong><span>Countries worked in</span></li>
+            <li><strong>7</strong><span>Years of practice</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow reveal">04 — Contact</p>
+      <h2 class="contact__title reveal">
+        <span class="reveal-line"><span>Let's create</span></span>
+        <span class="reveal-line"><span>something together.</span></span>
+      </h2>
+      <a href="mailto:hello@example.com" class="contact__mail reveal">hello@example.com</a>
+      <ul class="contact__social reveal">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Vimeo">Vimeo</a></li>
+        <li><a href="#" aria-label="Behance">Behance</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Portfolio. All rights reserved.</span>
+    <span>Crafted with care.</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+    <button class="lightbox__prev" aria-label="Previous">&#8592;</button>
+    <img alt="" />
+    <button class="lightbox__next" aria-label="Next">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
